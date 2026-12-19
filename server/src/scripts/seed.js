@@ -4,7 +4,7 @@
  *
  *   npm run seed
  *
- * Demo logins (password: password123): priya@demo.local, arjun@demo.local, sara@demo.local
+ * Demo logins (password: password123): zakwan@demo.local, arjun@demo.local, sara@demo.local
  */
 const mongoose = require('mongoose');
 const { mongoUri } = require('../config/env');
@@ -16,7 +16,7 @@ const DAY = 24 * 60 * 60 * 1000;
 const HOUR = 60 * 60 * 1000;
 
 const DEMO_USERS = [
-  { name: 'Priya Sharma', email: 'priya@demo.local' },
+  { name: 'Zakwan Khan', email: 'zakwan@demo.local' },
   { name: 'Arjun Mehta', email: 'arjun@demo.local' },
   { name: 'Sara Khan', email: 'sara@demo.local' },
 ];

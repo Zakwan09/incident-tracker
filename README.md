@@ -131,7 +131,7 @@ Register the first account: it becomes the admin.
 Optional demo data (adds data, never deletes; running it twice does nothing):
 
 ```bash
-cd server && npm run seed     # logins: priya@demo.local, arjun@demo.local, sara@demo.local / password123
+cd server && npm run seed     # logins: zakwan@demo.local, arjun@demo.local, sara@demo.local / password123
 ```
 
 ## Testing
