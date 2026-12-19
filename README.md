@@ -214,8 +214,6 @@ I used the Code0 (CodeZero) VS Code extension with OpenRouter's free models. For
 
 Code0 was fastest at structure: finding the relevant files, outlining a test suite, and producing a first draft. It was least reliable on exact details such as API names, response shapes and test isolation, and it once reported a task as complete when it was not. Reviewing its plan before approving, and its code before running it, caught every problem above, including one that could have deleted real data.
 
-*Other tools:* <!-- Be honest here: name any other AI assistants you used while building this project, and what for. -->
-
 ## Known limitations
 
 - Reopening an incident clears its resolved time, so the "resolved per day" chart counts only incidents that are still resolved.
