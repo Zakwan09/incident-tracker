@@ -28,7 +28,7 @@ const createService = asyncHandler(async (req, res) => {
 // PATCH /api/services/:id  (admin)
 const updateService = asyncHandler(async (req, res) => {
   const service = await Service.findByIdAndUpdate(req.params.id, pick(req.body, EDITABLE), {
-    new: true,
+    returnDocument: 'after',
     runValidators: true,
   });
   if (!service) throw ApiError.notFound('Service not found');
